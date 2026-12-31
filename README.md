@@ -269,5 +269,3 @@ There're several options:
 ## 6. LICENSE
 
 [MIT](LICENSE)
-
-Copyright 2024-2025 macocci7.

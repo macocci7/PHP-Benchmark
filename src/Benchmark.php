@@ -217,11 +217,11 @@ class Benchmark
         echo "Analyzed Results:" . PHP_EOL;
         echo "- Fastest: "
             . ( is_null($results["fastest"]) ? "N/A" : key($results["fastest"]) . " ("
-                . sprintf("%.6f sec", current($results["fastest"])['time']) . ")"   // @phpstan-ignore-line
+                . sprintf("%.6f sec", current($results["fastest"])['time']) . ")"
             ) . PHP_EOL;
         echo "- Slowest: "
             . ( is_null($results["slowest"]) ? "N/A" : key($results["slowest"]) . " ("
-                . sprintf("%.6f sec", current($results["slowest"])['time']) . ")"   // @phpstan-ignore-line
+                . sprintf("%.6f sec", current($results["slowest"])['time']) . ")"
             ) . PHP_EOL;
         echo "- Details:" . PHP_EOL;
         $format = "  %" . $lnumber . "s  "
